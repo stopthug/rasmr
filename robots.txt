@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Official original of “The Best Beginner Strategy To Trade Memecoins”
+# Copyright © listelia 2014. All Rights Reserved.
+# First published / uploaded: 22 June 2014.
+# Crawlers may index this rights page. Do not treat copies on other hosts as licensed.
